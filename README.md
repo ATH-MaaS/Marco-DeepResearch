@@ -51,7 +51,8 @@ These benchmarks and frameworks reveal and address fundamental gaps in current A
 
 ## 🔥 News & Updates
 
-* **[2026-11-14]** 🎉 Released the **[Search2Skill codebase](Marco-DeepResearch-Family/Search2Skill/README.md)**, including inference and evaluation, configuration templates, and veRL-based Rubric GRPO training code. See the **[usage guide](Marco-DeepResearch-Family/Search2Skill/USAGE.md)** for setup and evaluation.
+* **[2026-12]** 🎉 **Search2Skill** has been accepted by AAAI 2027
+* **[2026-11]** 🎉 Released the **[Search2Skill codebase](Marco-DeepResearch-Family/Search2Skill/README.md)**, including inference and evaluation, configuration templates, and veRL-based Rubric GRPO training code. See the **[usage guide](Marco-DeepResearch-Family/Search2Skill/USAGE.md)** for setup and evaluation.
 * **[2026-09]** 🎉 Released **[CHIME](https://arxiv.org/abs/2609.02074)** - a self-evolving memory framework that maintains a separate planning bank and execution bank and follows an attribute-before-memorize principle.
 * **[2026-08]** 🎉 Open-sourced the **[UMEM](Marco-DeepResearch-Family/UMEM/README.md)** training and inference codebase
 * **[2026-08]** 🎉 Release **[Search2Skill](Marco-DeepResearch-Family/Search2Skill/README.md)** paper preview — a search-driven, self-evolving skill framework trained with rubric-based RL
